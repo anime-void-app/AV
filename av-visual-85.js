@@ -72,7 +72,9 @@
    return {glyph,name,small};
   });
   journey.append(head,grid);
-  hero.insertAdjacentElement('afterend',journey);
+  const rankCard=document.getElementById('av81Hero');
+  if(rankCard&&rankCard.parentElement===hero.parentElement)rankCard.insertAdjacentElement('afterend',journey);
+  else hero.insertAdjacentElement('afterend',journey);
   function render(){
    const t=dictionaries[ru()?'ru':'en'];
    kicker.textContent=t.heroKicker;title.textContent=t.heroTitle;copy.textContent=t.heroCopy;
