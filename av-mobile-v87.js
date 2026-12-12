@@ -56,6 +56,7 @@
   try{window.AVAmbience?.stop?.();}catch{}
   document.getElementById('avAmbienceToggle')?.remove();
   document.getElementById('avAmbiencePanel')?.remove();
+  document.querySelectorAll('.m21-audio-quick').forEach(node=>node.remove());
   if(!document.querySelector('link[href*="av-atmosphere.css"]')){const css=document.createElement('link');css.rel='stylesheet';css.href='av-atmosphere.css?v=24.29';document.head.append(css);}
   document.querySelector('script[src*="av-atmosphere.js"]')?.remove();
   const script=document.createElement('script');script.src='av-atmosphere.js?v=25.3';script.async=true;document.head.append(script);
