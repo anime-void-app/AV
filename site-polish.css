@@ -1437,3 +1437,8 @@ body:is(.av-home,.av-profile-page) .av-47-recent-preview a:focus-visible{
   body:is(.av-home,.av-profile-page) .av-47-recent-info>strong{font-size:12px}
   body:is(.av-home,.av-profile-page) .av-47-recent-info>small{font-size:10px}
 }
+
+
+/* ANIME VOID V86 — non-blocking catalogue recovery state. */
+body:not(.av-profile-page) #catalog .av-catalog-status[data-state="error"]{color:#f0a8b7}
+body.theme-light:not(.av-profile-page) #catalog .av-catalog-status[data-state="error"]{color:#a32d4b}

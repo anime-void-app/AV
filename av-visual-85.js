@@ -4,6 +4,7 @@
  'use strict';
  const ready=()=>{
   document.body?.classList.add('av85-ready');
+  if(!document.querySelector('script[data-av-mobile-v87]')){const mobile=document.createElement('script');mobile.src='av-mobile-v87.js?v=87.0';mobile.async=true;mobile.dataset.avMobileV87='true';document.head.append(mobile);}
   if(!document.body?.classList.contains('av-home'))return;
   const hero=document.querySelector('main .hero');
   if(!hero || document.querySelector('.av85-journey'))return;

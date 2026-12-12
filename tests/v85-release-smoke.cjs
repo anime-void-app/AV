@@ -8,8 +8,8 @@ const pages=['index.html','anime.html','watch.html','match.html','profile.html',
 test('V85 theme enabled on all 26 core pages',()=>{
  for(const page of pages){
   const html=read(page);
-  assert.equal(html.split('av-visual-85.css?v=85.0').length-1,1,page);
-  assert.equal(html.split('av-visual-85.js?v=85.0').length-1,1,page);
+  assert.equal(html.split('av-visual-85.css?v=87.0').length-1,1,page);
+  assert.equal(html.split('av-visual-85.js?v=87.0').length-1,1,page);
  }
 });
 test('V85 home navigation and PWA install survives hero replacement',()=>{
@@ -25,13 +25,13 @@ test('V93 Android landing links only to verified GitHub preview, not RuStore che
  assert.match(html,/не релиз RuStore/);
  assert.match(html,/оплата, подписки и платные функции не подключены/);
  assert.match(html,/releases\/download\/v2\.4\.0-beta1\/animevoid-v94-preview\.apk/);
- assert.match(html,/av-visual-85.css\?v=85\.0/);
+ assert.match(html,/av-visual-85.css\?v=87\.0/);
  assert.doesNotMatch(html,/rustore\.ru\/catalog\/app\/ru\.animevoid\.app/);
 });
 test('V85 offline assets are precached with fresh version',()=>{
  const sw=read('service-worker.js');
- assert.match(sw,/av-AV-core-v85\.0/);
- for(const asset of ['av-visual-85.css?v=85.0','av-visual-85.js?v=85.0','app.html'])
+ assert.match(sw,/av-AV-core-v87\.0/);
+ for(const asset of ['av-visual-85.css?v=87.0','av-visual-85.js?v=87.0','app.html'])
   assert.ok(sw.includes(asset),asset);
  assert.doesNotThrow(()=>new vm.Script(sw,{filename:'service-worker.js'}));
 });

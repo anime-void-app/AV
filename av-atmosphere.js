@@ -132,7 +132,7 @@ function open(){
  panel.addEventListener('close',()=>{panel.remove();panel=null;button.setAttribute('aria-expanded','false');(invoker?.checkVisibility?.()?invoker:header.querySelector(".av-menu-toggle"))?.focus({preventScroll:true});});
  buildLibrary();paint();document.body.append(panel);button.setAttribute('aria-expanded','true');panel.showModal();
 }
-window.AVAmbience={stop:manualStop,active:()=>playing||busy,open,stopForMedia:()=>{clearTimeout(sleepTimer);sleepTimer=null;sleepMinutes=0;sleepDeadline=0;if(playing||busy)stop(ru()?'Фон выключен, чтобы не мешать видео.':'Ambience stopped for video.');},debug:()=>({playing,busy,operation,state:context?.state})};button.onclick=open;
+window.AVAmbience={version:'25.3',stop:manualStop,active:()=>playing||busy,open,stopForMedia:()=>{clearTimeout(sleepTimer);sleepTimer=null;sleepMinutes=0;sleepDeadline=0;if(playing||busy)stop(ru()?'Фон выключен, чтобы не мешать видео.':'Ambience stopped for video.');},debug:()=>({playing,busy,operation,state:context?.state})};button.onclick=open;
 new MutationObserver(labels).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
 // Background playback remains active; the OS may still suspend audio.
 addEventListener('pagehide',()=>stop());
