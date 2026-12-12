@@ -45,7 +45,7 @@ test('PWA cache revision includes the updated catalogue recovery stylesheet',()=
  const html=read('index.html');
  const sw=read('service-worker.js');
  assert.match(html,/site-polish\.css\?v=48\.0/);
- assert.match(sw,/av-AV-core-v86\.0/);
+ assert.match(sw,/av-AV-core-v87\.0/);
  assert.match(sw,/site-polish\.css\?v=48\.0/);
  assert.doesNotThrow(()=>new vm.Script(sw,{filename:'service-worker.js'}));
 });
