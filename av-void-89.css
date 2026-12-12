@@ -9,8 +9,12 @@
  --av89-panel:#171020;--av89-panel-raised:#21172e;
 }
 body.av-home:not(.theme-light){
- --vi-bg:#090711;--vi-panel:#171020;--vi-text:#f6efff;
- --av-accent:#c49aff;--av-line:rgba(198,159,244,.23);
+ --vi-bg:#090711;--vi-panel:#171020;--vi-text:#f6efff;--vi-accent:#c49aff;
+ --av-accent:#c49aff;--av-solid:#7e50a9;--av-tint:#2b1d3d;--av-raised:#21172e;
+ --av-text:#f6efff;--av-muted:#c1b2d3;--av-surface:#171020;--av-line:rgba(198,159,244,.23);
+ --av85-bg:#090711;--av85-surface:#171020;--av85-soft:#21172e;
+ --av85-line:rgba(198,159,244,.23);--av85-muted:#c1b2d3;
+ --av87-panel:rgba(23,16,32,.92);--av87-muted:#c1b2d3;
  background-color:#090711!important;
  background-image:
   radial-gradient(ellipse 66vw 48vw at 88% 2%,rgba(126,77,180,.2),transparent 72%),
