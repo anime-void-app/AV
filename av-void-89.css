@@ -372,3 +372,92 @@ body.av-mobile-v87 .av-ambience-panel{
  border-color:rgba(195,158,242,.28)!important;
  background:rgba(19,13,29,.97)!important;
 }
+
+/* Account page: calm violet glass, clear Google handoff and accessible password reveal. */
+body.av-account-page{
+ --av89-line:rgba(195,153,242,.23);
+ background:
+  radial-gradient(ellipse at 92% -8%,rgba(139,83,195,.18),transparent 44%),
+  radial-gradient(ellipse at 0 85%,rgba(91,55,139,.12),transparent 42%),
+  #090711!important;color:#f5edff!important;
+}
+body.av-account-page header{
+ max-width:1180px!important;background:rgba(13,9,21,.78)!important;
+ border-bottom:1px solid var(--av89-line)!important;backdrop-filter:blur(20px);
+}
+body.av-account-page header>a{color:#f5edff!important;letter-spacing:.04em}
+body.av-account-page .layout{gap:clamp(22px,4vw,48px)!important}
+body.av-account-page .eyebrow{color:#cda8f6!important}
+body.av-account-page .layout>section>h1{color:#fbf6ff!important;letter-spacing:-.05em}
+body.av-account-page .card{
+ border:1px solid var(--av89-line)!important;
+ background:linear-gradient(145deg,rgba(30,21,44,.97),rgba(15,11,24,.98))!important;
+ box-shadow:0 24px 70px rgba(0,0,0,.26),inset 0 1px rgba(255,255,255,.035)!important;
+}
+body.av-account-page .account-nav button{
+ color:#d5c7e4!important;border-radius:11px!important;
+}
+body.av-account-page .account-nav button[aria-current=page]{
+ color:#fff!important;background:rgba(154,103,206,.22)!important;
+ border-color:rgba(204,165,248,.4)!important;
+}
+body.av-account-page .card :is(input:not([type=checkbox]),textarea,select){
+ background:#100b19!important;border:1px solid rgba(190,145,240,.3)!important;
+ color:#f6edff!important;border-radius:11px!important;
+}
+body.av-account-page .card :is(input,textarea,select):focus{
+ border-color:#c49aff!important;box-shadow:0 0 0 3px rgba(184,137,231,.14)!important;
+}
+body.av-account-page .card :is(button,.back){
+ border-color:rgba(190,145,240,.3)!important;background:#241832!important;color:#f4eaff!important;
+}
+body.av-account-page .card button.primary{
+ background:linear-gradient(115deg,#7745ad,#a36bdb)!important;
+ border-color:#c18aff!important;color:#fff!important;
+}
+body.av-account-page .card :is(button,.back):hover{border-color:#c18aff!important;background:#3a254e!important}
+body.av-account-page #googleLogin{
+ display:flex!important;align-items:center!important;justify-content:center!important;gap:12px!important;
+ min-height:54px!important;padding:12px 16px!important;
+ border:1px solid #e1d7ec!important;border-radius:13px!important;
+ background:#fbf9ff!important;color:#23162e!important;
+ box-shadow:0 8px 26px rgba(0,0,0,.18)!important;font-weight:800!important;
+}
+body.av-account-page #googleLogin:hover{background:#fff!important;border-color:#c9b0e6!important;transform:translateY(-1px)}
+body.av-account-page #googleLogin .av89-google-mark{
+ display:grid;place-items:center;flex:0 0 25px;width:25px;height:25px;
+ border-radius:50%;background:#fff;color:#4285f4;font:900 20px/1 Arial,sans-serif;
+ text-shadow:1px 0 #34a853,-1px 0 #ea4335;
+}
+body.av-account-page .av89-google-note{
+ margin:-5px 0 4px!important;color:#c7b8d7!important;
+ font-size:12px!important;line-height:1.55!important;text-align:center;
+}
+body.av-account-page .av73-browser-tip{color:#c1b2d3!important;font-size:12px!important}
+body.av-account-page .av89-password-wrap{
+ position:relative;display:block;width:100%;min-width:0;
+}
+body.av-account-page .av89-password-wrap>input{padding-right:88px!important}
+body.av-account-page .av89-password-toggle{
+ position:absolute!important;right:6px;top:50%;transform:translateY(-50%);
+ min-height:34px!important;min-width:68px!important;padding:5px 9px!important;
+ border:1px solid rgba(190,145,240,.25)!important;border-radius:8px!important;
+ background:rgba(147,98,195,.15)!important;color:#e3cff7!important;
+ font:700 11px/1.2 system-ui,sans-serif!important;
+}
+body.av-account-page .av89-password-toggle:hover{background:rgba(147,98,195,.27)!important}
+body.av-account-page #accountStatus[data-phase=error],
+body.av-account-page #accountStatus[data-phase=conflict]{
+ border-color:#d67b9d!important;color:#ffd2e2!important;background:rgba(119,37,69,.12)!important;
+}
+body.av-account-page .muted,
+body.av-account-page .details,
+body.av-account-page footer{color:#c1b2d3!important}
+body.av-account-page .note{border-left-color:#c49aff!important}
+body.av-account-page :focus-visible{outline:3px solid #d5b2ff!important;outline-offset:3px!important}
+@media(max-width:600px){
+ body.av-account-page header{padding:16px!important}
+ body.av-account-page .layout{padding-inline:12px!important}
+ body.av-account-page .card{padding:16px!important}
+ body.av-account-page #googleLogin{min-height:50px!important}
+}
