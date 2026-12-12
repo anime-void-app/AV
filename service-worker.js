@@ -13,6 +13,8 @@ const NEW_CORE = [
  "av-visual-84.css?v=84.0",
  "av-visual-85.css?v=87.0",
  "av-visual-85.js?v=87.0",
+ "av-void-90.css?v=90.0",
+ "av-home-90.js?v=90.0",
  "av-mobile-v87.css?v=87.0",
  "av-mobile-v87.js?v=87.0",
  "app.html",
