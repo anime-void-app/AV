@@ -6,7 +6,7 @@
  const path=(location.pathname.split('/').pop()||'index.html').toLowerCase();
  const home=path==='index.html',ru=()=>document.documentElement.lang!=='en';
  const labels={
-  home:['Главная','Home'],search:['Поиск','Search'],match:['Для двоих','Match'],
+  home:['Главная','Home'],search:['Поиск','Search'],match:['Для двоих','Match'],map:['Карта','Map'],
   profile:['Профиль','Profile'],top:['Наверх','Back to top'],
   recent:['Продолжить','Continue'],calendar:['Расписание','Schedule'],history:['История','History'],
   library:['Мои списки','My lists'],explore:['Открытия','Explore'],install:['Установить приложение','Install app'],
@@ -19,7 +19,7 @@
  const items=[
   ['home','⌂','index.html'],
   ['search','⌕','index.html#catalog'],
-  ['match','♡','match.html'],
+  ['map','◎','universe.html'],
   ['history','↺','history.html'],
   ['profile','♙','profile.html']
  ];
@@ -28,7 +28,7 @@
   const a=create('a','av78-dock-link');a.href=href;a.dataset.nav=key;
   const symbol=create('span','av78-dock-icon');symbol.textContent=icon;symbol.setAttribute('aria-hidden','true');
   const name=create('span','av78-dock-label');name.textContent=t(key);a.append(symbol,name);
-  if(key==='home'&&home||key==='match'&&path==='match.html'||
+  if(key==='home'&&home||key==='map'&&path==='universe.html'||
    key==='history'&&path==='history.html'||key==='profile'&&path==='profile.html'||
    key==='search'&&['kodik.html','anime.html'].includes(path)){
    a.setAttribute('aria-current','page');
