@@ -1,6 +1,6 @@
 /* ANIME VOID — service worker: установка как приложение + офлайн-режим */
 
-const CORE_CACHE = "av-AV-core-v86.0";
+const CORE_CACHE = "av-AV-core-v87.0";
 const STUDIO_CACHE = "av-AV-studio-v79.0";
 const STUDIO_CACHE_LIMIT = 96;
 const IMAGE_CACHE = "av-AV-images-v3";
@@ -13,6 +13,8 @@ const NEW_CORE = [
  "av-visual-84.css?v=84.0",
  "av-visual-85.css?v=85.0",
  "av-visual-85.js?v=85.0",
+ "av-mobile-v87.css?v=87.0",
+ "av-mobile-v87.js?v=87.0",
  "app.html",
  "av-mobile-82.css?v=82.0",
   "index.html",
