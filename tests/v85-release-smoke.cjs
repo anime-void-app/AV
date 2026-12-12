@@ -25,7 +25,7 @@ test('V93 Android landing links only to verified GitHub preview, not RuStore che
  assert.match(html,/не релиз RuStore/);
  assert.match(html,/оплата, подписки и платные функции не подключены/);
  assert.match(html,/releases\/download\/v2\.4\.0-beta1\/animevoid-v94-preview\.apk/);
- assert.match(html,/av-visual-85.css\?v=85\.0/);
+ assert.match(html,/av-visual-85.css\?v=87\.0/);
  assert.doesNotMatch(html,/rustore\.ru\/catalog\/app\/ru\.animevoid\.app/);
 });
 test('V85 offline assets are precached with fresh version',()=>{
