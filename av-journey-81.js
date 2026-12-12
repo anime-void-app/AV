@@ -74,7 +74,7 @@
     }
     const action=el('a','av81-primary');action.href='profile.html';action.dataset.ru='Мой путь зрителя ↗';action.dataset.en='My viewer journey ↗';
     heroCard.append(top,h,desc,numbers,action);
-    hero.append(heroCard);
+    hero.insertAdjacentElement('afterend',heroCard);
     const menu=el('section','av81-explore');menu.id='av81Explore';
     const header=el('div','av81-explore-head');
     const title=el('h2');title.dataset.ru='Твоя следующая история';title.dataset.en='Your next story';
