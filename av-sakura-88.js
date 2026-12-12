@@ -87,19 +87,33 @@
  }
  function updateButton(){const b=document.getElementById('decorToggle');if(!b)return;const m=modes.find(x=>x.id===saved());if(m)b.textContent=m.icon;}
  function closeMenu(){document.querySelector('.decor-menu')?.remove();}
+ function refreshMenu(menu){
+  const title=menu.querySelector('.av88-menu-title');
+  if(title){const value=t('НОВЫЕ АТМОСФЕРЫ','NEW ATMOSPHERES');if(title.textContent!==value)title.textContent=value;}
+  for(const m of modes){
+   const b=[...menu.querySelectorAll('[data-av88-mode]')].find(x=>x.dataset.av88Mode===m.id);
+   if(!b)continue;
+   const label=b.querySelector('span:last-child'),value=t(m.ru,m.en);
+   if(label&&label.textContent!==value)label.textContent=value;
+   b.setAttribute('aria-pressed',String(saved()===m.id));
+  }
+ }
  function enhanceMenu(menu){
   if(menu.dataset.av88==='1')return;menu.dataset.av88='1';
   const sep=document.createElement('div');sep.className='decor-sep av88-separator';menu.append(sep);
-  const title=document.createElement('div');title.className='av88-menu-title';title.textContent=t('НОВЫЕ АТМОСФЕРЫ','NEW ATMOSPHERES');menu.append(title);
-  for(const m of modes){const b=document.createElement('button');b.type='button';b.className='decor-option av88-decor-option';b.dataset.av88Mode=m.id;b.setAttribute('aria-pressed',String(saved()===m.id));const icon=document.createElement('span');icon.textContent=m.icon;const label=document.createElement('span');label.textContent=t(m.ru,m.en);b.append(icon,label);b.addEventListener('click',()=>choose(m.id));menu.append(b);}
+  const title=document.createElement('div');title.className='av88-menu-title';menu.append(title);
+  for(const m of modes){const b=document.createElement('button');b.type='button';b.className='decor-option av88-decor-option';b.dataset.av88Mode=m.id;const icon=document.createElement('span');icon.textContent=m.icon;const label=document.createElement('span');b.append(icon,label);b.addEventListener('click',()=>choose(m.id));menu.append(b);}
+  refreshMenu(menu);
  }
  const originalSelect=window.selectDecor;
  if(typeof originalSelect==='function')window.selectDecor=choose;
  observer=new MutationObserver(records=>{for(const r of records)for(const n of r.addedNodes)if(n.nodeType===1){if(n.matches?.('.decor-menu'))enhanceMenu(n);n.querySelectorAll?.('.decor-menu').forEach(enhanceMenu);}});
  observer.observe(document.body,{childList:true,subtree:true});
+ const languageObserver=new MutationObserver(()=>document.querySelectorAll('.decor-menu[data-av88="1"]').forEach(refreshMenu));
+ languageObserver.observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
  if(modes.some(x=>x.id===saved()))start(saved());
  updateButton();
  reduced.addEventListener('change',()=>{if(reduced.matches)stop();else if(modes.some(x=>x.id===saved()))start(saved());});
  document.addEventListener('visibilitychange',()=>{if(document.hidden)stop();else if(modes.some(x=>x.id===saved()))start(saved());});
- addEventListener('pagehide',stop);
+ addEventListener('pagehide',()=>{stop();observer.disconnect();languageObserver.disconnect()});
 })();
