@@ -54,7 +54,7 @@ body.av-mobile-v87 .av-ambience-panel input[type=range]{min-height:44px}
   min-width:0!important;max-width:100%;font-size:clamp(18px,5vw,22px)!important;line-height:1.2;
   letter-spacing:-.04em!important;white-space:nowrap;flex:1 1 auto
  }
- body.av-mobile-v87>header .header-actions{
+ body.av-mobile-v87>header>nav,body.av-mobile-v87>header>.av-46-top-nav{flex:1 1 100%;min-width:0;max-width:100%;display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;white-space:nowrap}\n body.av-mobile-v87>header>nav a,body.av-mobile-v87>header>.av-46-top-nav a{flex:0 0 auto;min-height:42px;display:inline-flex;align-items:center}\n body.av-mobile-v87>header .av-ambience-toggle{flex:0 0 auto;min-height:42px}\n body.av-mobile-v87>header .header-actions{
   display:flex!important;align-items:center!important;gap:7px!important;flex:1 1 100%;width:100%!important;
   min-width:0!important;max-width:100%;flex-wrap:nowrap!important;overflow-x:auto;overflow-y:hidden;
   scrollbar-width:none;-webkit-overflow-scrolling:touch
@@ -145,7 +145,7 @@ body.av-mobile-v87 .av-ambience-panel input[type=range]{min-height:44px}
  body.av-watch-page #avPlayer{width:100%!important;max-width:100%!important;min-width:0!important;border-radius:15px;overflow:hidden}
  body.av-watch-page #avPlayer :is(video,iframe){max-width:100%!important}
  body.av-watch-page .avp2-tracker{margin-top:14px;border-radius:16px}
- body.av-watch-page .avp2-tracker>.controls{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+ body.av-watch-page .avp2-tracker>.controls{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
  body.av-watch-page .avp2-tracker .control-btn{min-width:0;min-height:46px;padding:10px 8px;white-space:normal}
  body.av-watch-page .avp2-tracker .control-btn:last-child{grid-column:1/-1}
  body.av-watch-page .episode-grid{grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:7px!important}
