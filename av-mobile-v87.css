@@ -39,6 +39,8 @@ body.av-mobile-v87 .av-ambience-panel select{min-height:48px;border-radius:12px}
 body.av-mobile-v87 .av-ambience-panel input[type=range]{min-height:44px}
 @media(max-width:760px){
  html{scroll-padding-top:82px}
+ body.av-mobile-v87 main{animation:av87-page-enter .32s ease-out both}
+ @keyframes av87-page-enter{from{opacity:.98;transform:translateY(7px)}to{opacity:1;transform:translateY(0)}}
  body.av-mobile-v87{
   min-width:320px;padding-bottom:calc(102px + env(safe-area-inset-bottom,0px))!important;
   background-attachment:scroll!important
@@ -167,6 +169,7 @@ body.av-mobile-v87 .av-ambience-panel input[type=range]{min-height:44px}
  body.av-profile-page .stats-row{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:9px!important}
  body.av-profile-page .stat-card{min-width:0!important;padding:13px 10px!important;border-radius:14px!important}
  body.av-profile-page .stat-card strong{font-size:clamp(20px,5vw,27px)!important}
+ body.av-profile-page .stat-card:last-child:nth-child(odd){grid-column:1/-1}
  body.av-profile-page .av-reborn-workshop-grid{grid-template-columns:1fr!important}
  body.av-profile-page .av-reborn-workshop-card{min-height:92px!important}
  body.av-account-page .layout{display:grid!important;grid-template-columns:minmax(0,1fr)!important;gap:14px!important;width:100%!important;max-width:100%!important;margin:14px auto!important;padding:0 12px!important}
@@ -211,6 +214,7 @@ body.av-mobile-v87 .av-ambience-panel input[type=range]{min-height:44px}
  body.av-mobile-v87 :is(.av78-dock-link,.av85-journey-card,.av78-hub-link,.av-home .card){transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease}
  body.av-mobile-v87 :is(.av85-journey-card,.av78-hub-link,.av-home .card):hover{transform:translateY(-3px);border-color:rgba(190,163,255,.38)}
 }
+body[data-av87-low-motion=true] .av87-ambient::before,body[data-av87-low-motion=true] .av87-ambient::after{animation:none!important}
 @media(prefers-reduced-motion:reduce){
  body.av-mobile-v87 *,body.av-mobile-v87 *::before,body.av-mobile-v87 *::after{
   scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important
