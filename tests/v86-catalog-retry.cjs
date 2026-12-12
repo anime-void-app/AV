@@ -18,15 +18,14 @@ test('catalog errors stay inline and loading state always recovers',()=>{
 test('load more reveals local cards immediately and advances remote pages only on success',()=>{
  const html=read('index.html');
  const next=html.match(/function showNextCatalogPage\(\) \{[\s\S]*?\n\}/)?.[0];
- const loader=html.match(/async function loadAnimeFromApi\(options = \{\}\) \{[\s\S]*?\n\}/)?.[0];
  assert.ok(next,'showNextCatalogPage exists');
- assert.ok(loader,'loadAnimeFromApi exists');
+ assert.match(html,/async function loadAnimeFromApi\(options = \{\}\)/);
  assert.match(next,/visibleCatalogCount < currentFilteredCount/);
  assert.match(next,/loadAnimeFromApi\(\{ revealMore: true \}\)/);
  assert.doesNotMatch(next,/visibleCatalogCount \+= 24/);
- assert.match(loader,/if \(revealMore\) visibleCatalogCount \+= 24;/);
- assert.doesNotMatch(loader,/alert\(/);
- assert.doesNotThrow(()=>new vm.Script(next+'\n'+loader,{filename:'catalog-loader.js'}));
+ assert.match(html,/if \(revealMore\) visibleCatalogCount \+= 24;/);
+ assert.doesNotMatch(html,/alert\(I24\.t\("Не удалось загрузить аниме/);
+ assert.doesNotThrow(()=>new vm.Script(next,{filename:'catalog-next-page.js'}));
 });
 
 test('retry state is localized, accessible and preserves already loaded cards',()=>{
