@@ -1,6 +1,6 @@
 /* ANIME VOID — service worker: установка как приложение + офлайн-режим */
 
-const CORE_CACHE = "av-AV-core-v85.0";
+const CORE_CACHE = "av-AV-core-v86.0";
 const STUDIO_CACHE = "av-AV-studio-v79.0";
 const STUDIO_CACHE_LIMIT = 96;
 const IMAGE_CACHE = "av-AV-images-v3";
@@ -70,7 +70,7 @@ const NEW_CORE = [
   "av-player.css?v=24.36",
   "av-player-home.js?v=24.36",
   "player-sources.js?v=24.36",
-  "site-polish.css?v=47.0",
+  "site-polish.css?v=48.0",
   "av-dashboard-46.js?v=67.0",
   "av-watch-ledger.js?v=47.0",
   "av-recent-48.css?v=63.0",
