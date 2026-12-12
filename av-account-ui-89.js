@@ -6,7 +6,7 @@
  const paint=(input,button)=>{
   const shown=input.type==='text';
   const label=shown?t('Скрыть','Hide'):t('Показать','Show');
-  button.textContent=label;
+  if(button.textContent!==label)button.textContent=label;
   button.setAttribute('aria-label',shown?t('Скрыть пароль','Hide password'):t('Показать пароль','Show password'));
   button.setAttribute('aria-pressed',String(shown));
  };
