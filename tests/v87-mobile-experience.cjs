@@ -32,7 +32,8 @@ test('V87 mobile script is lightweight, progressive and never starts audio autom
  assert.match(js,/IntersectionObserver/);
  assert.match(js,/prefers-reduced-motion/);
  assert.match(js,/av-atmosphere\.js\?v=25\.3/);
- assert.match(js,/!window\.AVAmbience/);
+ assert.match(js,/AVAmbience\?\.version!=='25\.3'/);
+ assert.match(js,/av-shell\.js\?v=21/);
  assert.doesNotMatch(js,/\.play\(\)|\.start\(\)/);
  assert.doesNotThrow(()=>new vm.Script(js,{filename:'av-mobile-v87.js'}));
 });
@@ -48,6 +49,7 @@ test('mobile navigation uses one dock and includes the universe map',()=>{
 
 test('existing ambience remains opt-in and the new assets are available offline',()=>{
  const audio=read('av-atmosphere.js'),sw=read('service-worker.js');
+ assert.match(audio,/version:'25\.3'/);
  assert.match(audio,/button\.onclick=open/);
  assert.match(audio,/panel\.querySelector\('#avAmbiencePlay'\)\.onclick/);
  assert.match(sw,/av-AV-core-v87\.0/);
