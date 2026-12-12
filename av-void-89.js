@@ -16,7 +16,7 @@
  const schedule=()=>{if(!raf)raf=requestAnimationFrame(update)};
  addEventListener('scroll',schedule,{passive:true});addEventListener('resize',schedule,{passive:true});
  addEventListener('pageshow',schedule);update();
- const editing=el=>!!el?.closest('input,textarea,select,[contenteditable=true],[role=dialog],dialog[open]');
+ const editing=el=>!!el?.closest?.('input,textarea,select,[contenteditable=true],[role=dialog],dialog[open]');
  document.addEventListener('keydown',event=>{
   if(event.defaultPrevented||event.altKey||event.shiftKey||editing(event.target))return;
   const shortcut=event.key==='/'||((event.ctrlKey||event.metaKey)&&event.key.toLowerCase()==='k');
