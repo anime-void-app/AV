@@ -30,7 +30,7 @@ test('V93 Android landing links only to verified GitHub preview, not RuStore che
 });
 test('V85 offline assets are precached with fresh version',()=>{
  const sw=read('service-worker.js');
- assert.match(sw,/av-AV-core-v86\.0/);
+ assert.match(sw,/av-AV-core-v87\.0/);
  for(const asset of ['av-visual-85.css?v=85.0','av-visual-85.js?v=85.0','app.html'])
   assert.ok(sw.includes(asset),asset);
  assert.doesNotThrow(()=>new vm.Script(sw,{filename:'service-worker.js'}));
