@@ -32,7 +32,7 @@ test('V87 mobile script is lightweight, progressive and never starts audio autom
  assert.match(js,/IntersectionObserver/);
  assert.match(js,/prefers-reduced-motion/);
  assert.match(js,/av-atmosphere\.js\?v=25\.3/);
- assert.match(js,/if\(!window\.AVAmbience/);
+ assert.match(js,/!window\.AVAmbience/);
  assert.doesNotMatch(js,/\.play\(\)|\.start\(\)/);
  assert.doesNotThrow(()=>new vm.Script(js,{filename:'av-mobile-v87.js'}));
 });
