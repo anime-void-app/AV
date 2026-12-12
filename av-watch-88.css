@@ -1,0 +1,101 @@
+/* ANIME VOID 88 — unified violet watch experience. No mint/teal success palette. */
+body.av-watch-page{
+  --av88-bg:#08060f;--av88-panel:#151020;--av88-panel2:#21172f;
+  --av88-line:rgba(193,151,244,.24);--av88-line-strong:rgba(207,163,255,.52);
+  --av88-text:#f6efff;--av88-muted:#c1b2d3;--av88-accent:#c18aff;
+  background:
+    radial-gradient(ellipse at 86% 0%,rgba(126,74,177,.13),transparent 42%),
+    radial-gradient(ellipse at 0% 50%,rgba(82,49,126,.10),transparent 45%),
+    #08060f!important;color:var(--av88-text)!important;
+}
+body.av-watch-page .watch-top p,
+body.av-watch-page .av-watch57-hint,
+body.av-watch-page .av-watch57-source-note{color:var(--av88-muted)!important}
+body.av-watch-page #avPlayer .avp2,
+body.av-watch-page #avPlayer .av-kodik{
+  background:linear-gradient(145deg,rgba(28,20,42,.98),rgba(12,9,20,.98))!important;
+  border:1px solid var(--av88-line)!important;
+  box-shadow:0 24px 70px rgba(0,0,0,.32),inset 0 1px rgba(255,255,255,.035)!important;
+}
+body.av-watch-page #avPlayer .avp2 h2,
+body.av-watch-page #avPlayer .av-kodik h2{color:#f7efff!important}
+body.av-watch-page #avPlayer :is(.avp2-meta,.avp2-status,.avk-dub,.avk-quality,.avk-progress span){color:#c6b6d8!important}
+body.av-watch-page #avPlayer :is(button,a.avp2-button,select){
+  border-color:rgba(190,145,240,.3)!important;background:#241832!important;color:#f5eaff!important;
+}
+body.av-watch-page #avPlayer :is(button,a.avp2-button):hover,
+body.av-watch-page #avPlayer button[aria-pressed=true]{
+  border-color:#c18aff!important;background:#493064!important;
+}
+body.av-watch-page #avPlayer button.avp2-primary,
+body.av-watch-page #avPlayer .avk-start{
+  background:linear-gradient(115deg,#7745ad,#a36bdb)!important;border-color:#c18aff!important;color:#fff!important;
+}
+body.av-watch-page #avPlayer .avk-progress progress,
+body.av-watch-page #avPlayer .avk-progress progress::-webkit-progress-bar{background:#382746!important}
+body.av-watch-page #avPlayer .avk-progress progress::-webkit-progress-value,
+body.av-watch-page #avPlayer .avk-progress progress::-moz-progress-bar{background:linear-gradient(90deg,#8b55c5,#d1a2ff)!important}
+body.av-watch-page #avPlayer .avp2-list [aria-current=true],
+body.av-watch-page #avPlayer .avk-episodes .episode.active{
+  background:linear-gradient(120deg,#694093,#9560c7)!important;border-color:#d0a6ff!important;color:#fff!important;
+}
+body.av-watch-page #avPlayer .avp2-list [data-finished=true]:after{color:#d3b3fa!important}
+body.av-watch-page #avPlayer .avk-progress strong{color:#f3e7ff!important}
+body.av-watch-page #avPlayer .avp2-status[data-error=true]{color:#ffabbf!important}
+body.av-watch-page :is(.av-watch-meter,.av-watch-summary,.av81-watch-hint,#avEpisodeNotice,.av-watch57-source-note){
+  box-sizing:border-box;border:1px solid rgba(190,145,240,.28)!important;
+  border-radius:14px!important;background:linear-gradient(135deg,rgba(49,31,69,.78),rgba(24,17,37,.9))!important;
+  color:#e7d8f6!important;box-shadow:0 12px 30px rgba(0,0,0,.14)!important;
+}
+body.av-watch-page .av-watch-meter{padding:16px 18px!important;margin:16px 0!important}
+body.av-watch-page .av-watch-meter :is(strong,p,small){color:#e8dcf5!important}
+body.av-watch-page .av-watch-meter progress{
+  appearance:none;width:100%;height:7px;border:0;border-radius:99px;overflow:hidden;background:#382746!important;
+}
+body.av-watch-page .av-watch-meter progress::-webkit-progress-bar{background:#382746!important}
+body.av-watch-page .av-watch-meter progress::-webkit-progress-value{background:linear-gradient(90deg,#8754bd,#d0a3ff)!important;border-radius:99px}
+body.av-watch-page .av-watch-meter progress::-moz-progress-bar{background:linear-gradient(90deg,#8754bd,#d0a3ff)!important}
+body.av-watch-page .av-watch-summary{padding:18px!important}
+body.av-watch-page .av-watch-summary strong{color:#f1e5ff!important}
+body.av-watch-page #avEpisodeNotice{padding:12px 15px!important;color:#eadcf8!important}
+body.av-watch-page #avEpisodeNotice a{color:#d4adff!important}
+body.av-watch-page .av-watch57-toolbar{
+  border-color:var(--av88-line)!important;
+  background:linear-gradient(135deg,rgba(40,26,57,.96),rgba(18,13,29,.97))!important;
+  box-shadow:0 18px 50px rgba(0,0,0,.2)!important;
+}
+body.av-watch-page .av-watch57-pager,
+body.av-watch-page .av-watch57-page-btn,
+body.av-watch-page .av-watch57-link{
+  border-color:rgba(194,151,242,.28)!important;background:#21172e!important;color:#f0e5fc!important;
+}
+body.av-watch-page .av-watch57-page-btn:hover:not(:disabled),
+body.av-watch-page .av-watch57-link:hover{border-color:#c18aff!important;background:#382449!important}
+body.av-watch-page .av-watch57-current,
+body.av-watch-page .av-watch66-current{background:rgba(177,126,224,.16)!important;color:#e8d2ff!important;border-color:rgba(199,157,246,.4)!important}
+body.av-watch-page .avp2-tracker{
+  border:1px solid var(--av88-line)!important;border-radius:18px!important;
+  background:linear-gradient(140deg,rgba(36,24,52,.95),rgba(17,12,27,.96))!important;
+  padding:clamp(14px,2vw,22px)!important;
+}
+body.av-watch-page .avp2-tracker>summary{color:#e9d8fa!important}
+body.av-watch-page .avp2-tracker .control-btn,
+body.av-watch-page .episode{
+  border-color:rgba(190,145,240,.28)!important;background:#21172e!important;color:#eee3fb!important;
+}
+body.av-watch-page .episode:hover,
+body.av-watch-page .episode.active{background:linear-gradient(120deg,#71469d,#9a68c9)!important;border-color:#d2aaff!important;color:#fff!important}
+body.av-watch-page .episode.watched:not(.active){color:#d6b7fa!important;border-color:rgba(197,154,245,.48)!important}
+body.av-watch-page .av-watch57-pager-status{color:#d9c8eb!important}
+body.av-watch-page :is(.av-watch-meter,.av-watch-summary,#avEpisodeNotice) :is(a,button){color:#e4caff!important}
+body.av-watch-page :is(.av-watch-meter,.av-watch-summary,#avEpisodeNotice):focus-within{border-color:#c18aff!important}
+@media(max-width:600px){
+ body.av-watch-page .av-watch-meter{padding:13px!important}
+ body.av-watch-page .avp2-tracker{padding:12px!important}
+ body.av-watch-page .av-watch57-toolbar{padding:14px!important}
+}
+@media(prefers-reduced-motion:reduce){
+ body.av-watch-page #avPlayer *,
+ body.av-watch-page .av-watch57-toolbar,
+ body.av-watch-page .episode{transition:none!important;animation:none!important}
+}
