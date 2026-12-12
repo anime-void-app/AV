@@ -52,8 +52,15 @@
  }
  // Reuse the site's existing, user-initiated sound engine. No autoplay or new audio source.
  const header=document.querySelector('header');
- if(header&&!window.AVAmbience&&!document.querySelector('script[src*="av-atmosphere.js"]')){
+ if(header&&window.AVAmbience?.version!=='25.3'){
+  try{window.AVAmbience?.stop?.();}catch{}
+  document.getElementById('avAmbienceToggle')?.remove();
+  document.getElementById('avAmbiencePanel')?.remove();
   if(!document.querySelector('link[href*="av-atmosphere.css"]')){const css=document.createElement('link');css.rel='stylesheet';css.href='av-atmosphere.css?v=24.29';document.head.append(css);}
+  document.querySelector('script[src*="av-atmosphere.js"]')?.remove();
   const script=document.createElement('script');script.src='av-atmosphere.js?v=25.3';script.async=true;document.head.append(script);
+ }
+ if(header&&!window.AVSoundShell&&!document.querySelector('script[src*="av-shell.js"]')){
+  const shell=document.createElement('script');shell.src='av-shell.js?v=21';shell.async=true;document.head.append(shell);
  }
 })();
