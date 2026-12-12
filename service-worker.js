@@ -11,8 +11,8 @@ const LICENSED_AUDIO = {"audio/japan-rain-v18.mp3": "e8adbedb517c7c30837ac4046dd
 
 const NEW_CORE = [
  "av-visual-84.css?v=84.0",
- "av-visual-85.css?v=85.0",
- "av-visual-85.js?v=85.0",
+ "av-visual-85.css?v=87.0",
+ "av-visual-85.js?v=87.0",
  "av-mobile-v87.css?v=87.0",
  "av-mobile-v87.js?v=87.0",
  "app.html",
