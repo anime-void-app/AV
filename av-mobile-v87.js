@@ -16,7 +16,7 @@
  if(navigator.connection?.saveData||navigator.hardwareConcurrency&&navigator.hardwareConcurrency<=4)body.dataset.av87LowMotion='true';
  const path=(location.pathname.split('/').pop()||'index.html').toLowerCase(),home=path==='index.html';
  const labels={home:['Главная','Home'],catalog:['Каталог','Catalog'],map:['Карта','Map'],history:['История','History'],profile:['Профиль','Profile'],top:['Наверх','Back to top']};
- const t=k=>labels[k][ru()?0:1],make=(tag,cls)=>{const e=document.createElement(tag);if(cls)e.className=cls;return e};
+ const t=k=>labels[k][ru()?0:1],make=(tag,cls,text)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(text!==undefined)e.textContent=text;return e};
  if(!document.getElementById('av78Dock')){
   const dock=make('nav','av78-dock');dock.id='av78Dock';
   dock.setAttribute('aria-label',ru()?'Навигация ANIME VOID':'ANIME VOID navigation');
